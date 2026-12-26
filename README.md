@@ -16,7 +16,7 @@ dll文件修改于官方日文本地化,翻译使用旧版官方中文(兼容性
 
 # 已知问题
 
-`关于VMware Workstation`,`VMware Workstation`与`Pro`之间有个`111`(产品信息那里也有)
+~~`关于VMware Workstation`,`VMware Workstation`与`Pro`之间有个`111`(产品信息那里也有)~~(`26.5.0.25993741`下未出现)
 
 # 使用
 
